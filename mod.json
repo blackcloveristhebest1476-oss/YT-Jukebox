@@ -1,0 +1,68 @@
+{
+  "geode": "6.1.0",
+  "gd": {
+    "win": "2.2091",
+    "mac": "2.2091",
+    "android": "2.2091",
+    "ios": "2.2091"
+  },
+  "version": "1.0.0",
+  "id": "gg8boy.yt-jukebox",
+  "name": "YT Jukebox",
+  "developers": [
+    "GG8boy"
+  ],
+  "description": "Paste a YouTube link and use its audio as any level's song",
+  "tags": [
+    "music",
+    "online",
+    "utility",
+    "interface"
+  ],
+  "settings": {
+    "pc-title": {
+      "name": "yt-dlp (Windows / macOS)",
+      "type": "title"
+    },
+    "ytdlp-path": {
+      "name": "Custom yt-dlp path",
+      "description": "Full path to a yt-dlp executable. Leave empty and the mod downloads its own copy the first time you use it.",
+      "type": "string",
+      "default": ""
+    },
+    "ffmpeg-path": {
+      "name": "Custom ffmpeg path",
+      "description": "Full path to ffmpeg (the file or the folder it's in). On Windows, leave empty and the mod downloads it automatically. On macOS, install it with <cy>brew install ffmpeg</c> or set the path here.",
+      "type": "string",
+      "default": ""
+    },
+    "cobalt-title": {
+      "name": "Cobalt (Android / iOS, optional on PC)",
+      "type": "title"
+    },
+    "cobalt-instance": {
+      "name": "Cobalt instance URL",
+      "description": "URL of a cobalt API instance (for example one you host yourself). When set, songs are downloaded through it instead of yt-dlp. This is the only way to use the mod on Android and iOS.",
+      "type": "string",
+      "default": ""
+    },
+    "cobalt-api-key": {
+      "name": "Cobalt API key",
+      "description": "Only needed if your cobalt instance requires one.",
+      "type": "string",
+      "default": ""
+    },
+    "general-title": {
+      "name": "General",
+      "type": "title"
+    },
+    "download-timeout": {
+      "name": "Download timeout (s)",
+      "description": "How long a single download may take before it is cancelled.",
+      "type": "int",
+      "default": 600,
+      "min": 30,
+      "max": 3600
+    }
+  }
+}
